@@ -1,0 +1,36 @@
+﻿@model JojoShop.Models.UserModel
+@{
+    ViewBag.Title = "Login";
+}
+
+<h2 style="text-align:center">Login</h2>
+
+
+@using (@Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+    <div style="text-align:center" class="login-container">
+        <h2>Đăng nhập</h2>
+        <form action="#" method="post">
+            @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+            <div class="form-group">
+                @*//Tên tài khoản*@
+                @Html.LabelFor(model => model.UserName, htmlAttributes: new { @class = "control-label" })
+                @Html.TextBoxFor(model => model.UserName, new { htmlAttributes = new { @class = "form-control" } })
+                @Html.ValidationMessageFor(model => model.UserName, "", new { @class = "text-danger" })
+            </div>
+            <div class="form-group">
+                @*Mật khẩu*@
+                @Html.Label("Password", htmlAttributes: new { @class = "control-label" })
+                @Html.PasswordFor(model => model.UserPassword, new { htmlAttributes = new { @class = "form-control" } })
+                @Html.ValidationMessageFor(model => model.UserPassword, "", new { @class = "text-danger" })
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Login" class="btn-login" />
+            </div>
+        </form>
+        <p>Chưa có tài khoản ? @Html.ActionLink("Đăng ký ngay", "Signup")
+        <p>Hoặc về @Html.ActionLink("Trang chu", "Index", "Product")</p>
+    </div>
+}
+

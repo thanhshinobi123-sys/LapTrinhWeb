@@ -1,0 +1,27 @@
+﻿@model JojoShop.Models.Product_Category
+@{
+    ViewBag.Title = "Details";
+}
+<link href="~/Content/css/Details.css" />
+<main>
+    <div class="container">
+        <div class="row">
+
+            <div class="col-sm-4">
+                <img src="~/Content/img/@Model.ProImage" class="img-thumbnail" style="width:70%;height:70%" />
+            </div>
+            <div class="col-sm-8">
+                <h2><strong style="color:purple">@Model.ProName</strong></h2>
+                <h1 style="color:gold">£ @Model.ProPrice</h1>
+                <h2>Loại sản phẩm: @Model.CatName</h2>
+                <div class="row">
+                    <div class="col-sm-3"><button class="btn btn-close"><span class="glyphicon glyphicon-shopping-cart"></span>@Html.ActionLink(" Them san pham", "OrderNow", "ShoppingCart", new { id = Model.ProId }, null)</button></div>
+                    <div class="col-sm-3"><button class="btn btn-close"><span class="glyphicon glyphicon-plus"></span> Mua liền !!!</button></div>
+                </div>
+                <div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam ex obcaecati hic harum omnis. Harum dignissimos atque dolor facere nesciunt sequi quam tempore vel, quasi minus, adipisci voluptas animi blanditiis.Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam ex obcaecati hic harum omnis. Harum dignissimos atque dolor facere nesciunt sequi quam tempore vel, quasi minus, adipisci voluptas animi blanditiis.Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam ex obcaecati hic harum omnis. Harum dignissimos atque dolor facere nesciunt sequi quam tempore vel, quasi minus, adipisci voluptas animi blanditiis.Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam ex obcaecati hic harum omnis. Harum dignissimos atque dolor facere nesciunt sequi quam tempore vel, quasi minus, adipisci voluptas animi blanditiis.Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam ex obcaecati hic harum omnis. Harum dignissimos atque dolor facere nesciunt sequi quam tempore vel, quasi minus, adipisci voluptas animi blanditiis.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>

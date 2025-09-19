@@ -1,0 +1,51 @@
+#hinh img{
+    width: 250px;
+    height: 250px;
+    animation-name: move;
+    animation-duration: 10s;
+    animation-iteration-count: 1;
+}
+#gioithieu h2{
+    font-weight: bold;
+    font-size: 50px;
+}
+#gioithieu p{
+    font-size: 27px;
+}
+@keyframes move{
+    0%{
+        padding-left: -2px;
+    }
+    100%{
+        padding-left: 0px;
+    }
+}
+.col-lg-8{
+    padding-left: 0px;
+}
+#facebook{
+    font-weight: bolder;
+    font-size: 50px;
+    background-color: #3C63CE;
+    color: white;
+    text-align: center;
+    border-radius: 50px;
+}
+#instagram{
+    font-weight: bolder;
+    font-size: 50px;
+    background-color: #CC2B6B;
+    color: white;
+    text-align: center;
+    border-radius: 50px;    
+}
+#facebook:hover{
+    transform: scale(1.2);
+}
+#instagram:hover{
+    transform: scale(1.2);
+}
+#lienhe{
+    font-weight: bold;
+    text-align: center;
+}

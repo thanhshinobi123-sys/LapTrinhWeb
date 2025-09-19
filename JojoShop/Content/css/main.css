@@ -1,0 +1,203 @@
+ul li {
+    list-style-type: none;
+}
+.col-md-4 ul li a {
+    float: left;
+    font-size: 13px;
+    padding: 10px 10px 10px 10px;
+    color: #B237C4;
+    font-size: 12px;
+}
+.col-md-3 ul li a {
+    float: right;
+    font-size: 15px;
+    padding: 10px 10px 10px 10px;
+    color: #B237C4;
+    font-size: 12px;
+}
+.container-fluid{
+    background-color: #f2f2f2;
+    position: fixed;
+    width: 100%;
+    z-index: 99px;
+}
+.col-md-4 ul li a:hover{
+    border-radius: 25px;
+    background-color: rgb(142, 208, 144);
+    color: whitesmoke;
+    background-color: #cd6bdc;
+} 
+.col-md-3 ul li a:hover{
+    border-radius: 25px;
+    background-color: rgb(142, 208, 144);
+    color: whitesmoke;
+    background-color: #cd6bdc;
+}    
+.container{
+    padding-top: 40px;
+    position: relative;
+    z-index: 2px;
+}
+.giohang{
+    float: right;
+    padding: 30px;
+}
+.giohang:hover{
+    background-color: #f2f2f2;
+}
+.aothatday:hover{
+    border-radius: 25px;
+    background-color: rgb(193, 233, 195);
+}
+.col-xs-12{
+    background-color: #B237C4;
+    margin-left: 0px;
+    
+}
+.col-xs-12 ul li a{
+    float: left;
+    padding: 15px 30px 15px 30px;
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+    
+}
+.col-xs-12 ul li a:hover{
+    background-color: #cc6eda;
+}
+#pl-0{
+    padding-left: 0px;
+}
+#content_right{
+    border: solid purple;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    padding-left: 0px;
+    padding-right: 0px;
+}
+#full_content{
+    padding-top: 10px;
+}
+#hinh{
+    width: 250px;
+    height: 250px;
+}
+#p-r-0{
+    padding-right: 0px;
+}
+.col-xs-4 li{
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.col-xs-4 ul li a{
+    color: rgb(255, 0, 0);
+    font-weight: bold;
+}
+.col-xs-4 ul li:hover{
+    background-color: rgb(255, 179, 179);
+}
+.col-xs-4 ul li:hover{
+    color: rgb(255, 0, 0);
+}
+.col-xs-4 ul li a{
+    text-decoration: none;
+}
+.col-xs-4{
+    list-style: none;
+}
+#content_left ul{
+    padding-left: 0px;
+}
+#content_left a{
+    color: red;
+}
+.col-xs-3{
+    height: 400px;
+    background-color: aliceblue;
+    border-radius: 10px;
+}
+.col-xs-3 a img{
+    width: 262px;
+    height: 300px;
+}
+.col-xs-3 a{
+    text-align: center;
+}
+.text h3{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 20px;
+}
+.price{
+    float: left;
+}
+.daban{
+    float: right;
+    color: rgb(116, 115, 115);
+}
+#danhmuc ul{
+    padding: 0px;
+}
+#direct ul{
+    padding: 0px;
+}
+footer{
+    background-color: #f2f2f2;
+}
+.col-xs-3 a :hover{
+    color: red;
+    text-decoration: none;
+}
+.col-xs-3 .panel{
+    border: 1.5px solid #B237C4;
+}
+.col-xs-3 {
+    display: inline-block;
+    vertical-align: middle;
+    -webkit-transform: perspective(1px) translateZ(0);
+    transform: perspective(1px) translateZ(0);
+    box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+    -webkit-transition-duration: 0.3s;
+    transition-duration: 0.3s;
+    -webkit-transition-property: transform;
+    transition-property: transform;
+    -webkit-transition-timing-function: ease-out;
+    transition-timing-function: ease-out;
+  }
+  .col-xs-3:hover, .col-xs-3:focus, .col-xs-3:active {
+    -webkit-transform: translateY(-8px);
+    transform: translateY(-15px);
+  }
+  .panel .panel-body {
+    padding: 5px;
+    }
+    .hvr-underline-from-center li a {
+        display: inline-block;
+        vertical-align: middle;
+        -webkit-transform: perspective(1px) translateZ(0);
+        transform: perspective(1px) translateZ(0);
+        box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+        position: relative;
+        overflow: hidden;
+      }
+      .hvr-underline-from-center li a:before {
+        content: "";
+        position: absolute;
+        z-index: -1;
+        left: 51%;
+        right: 51%;
+        bottom: 0;
+        background: gold;
+        height: 4px;
+        -webkit-transition-property: left, right;
+        transition-property: left, right;
+        -webkit-transition-duration: 0.3s;
+        transition-duration: 0.3s;
+        -webkit-transition-timing-function: ease-out;
+        transition-timing-function: ease-out;
+      }
+      .hvr-underline-from-center li a:hover:before, .hvr-underline-from-center li a:focus:before, .hvr-underline-from-center li a:active:before {
+        left: 0;
+        right: 0;
+      }
+      

@@ -1,0 +1,75 @@
+#tieude h2{
+    text-align: center;
+    margin-top: 5px;
+}
+#return{
+    margin-top: 13px;
+}
+#head{
+    background-color: #ffaeae;
+    position: fixed;
+    width: 100%;
+    color: red;
+}
+
+#tieude p{
+    border: solid rgb(162, 162, 162) 1px;
+    text-align: center;
+    width: 100%;
+}
+#gioithieu{
+    padding-top: 50px;
+}
+#gioithieu p{
+    text-align: center;
+    color: white;
+    background-color: rgb(245, 129, 245);
+}
+#gioithieu{
+    background-color: rgb(245, 129, 245) ;
+}
+#ghichu{
+    border: solid red 1px;
+    background-color: rgb(255, 175, 175);
+    color: red;
+}
+#ghichu a{
+    color: red;
+}
+#all_product{
+    border: solid black;
+}
+#product{
+    border: solid rgb(147, 147, 147) 1px;
+    height: 400px;
+}
+#product a img {
+    width: 212px;
+    height: 300px;
+}
+#product a{
+    text-align: center;
+}
+.text h3{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 20px;
+}
+.price{
+    float: left;
+}
+.daban{
+    float: right;
+    color: rgb(116, 115, 115);
+}
+#danhmuc ul{
+padding: 0px;
+list-style: none;
+}
+#direct ul{
+    padding: 0px;
+    list-style: none;
+}
+footer{
+    background-color: #f2f2f2;
+}

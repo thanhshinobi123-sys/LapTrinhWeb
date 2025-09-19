@@ -1,0 +1,18 @@
+﻿@model IEnumerable<JojoShop.Models.Product_Category>
+
+@foreach (var item in Model)
+{<div class="col-xs-3">
+        <a href="@Url.Action("Details" ,"Home",new {id = item.ProId})">
+            <div class="panel panel-info">
+                <div class="pannel-heading">
+                    <img src="~/Content/img/@item.ProImage" class="img-responsive" style="width: 100%;" alt="">
+                </div>
+                <div class="panel-body">
+                    <div class="text"><h3>@Html.ActionLink(@item.ProName, "Details", new { id = item.ProId })</h3></div>
+                    <div class="price">@Html.FormatValue(item.ProPrice, "{0:c}")</div>
+                    <div class="daban">Đã bán: @item.Sold</div>
+                </div>
+            </div>
+        </a>
+    </div>
+}

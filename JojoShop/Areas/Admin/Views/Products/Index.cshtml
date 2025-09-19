@@ -1,0 +1,64 @@
+﻿@model IEnumerable<JojoShop.Models.Product>
+
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Index</h2>
+
+<p>
+    @Html.ActionLink("Create New", "Create")
+</p>
+<table class="table">
+    <tr>
+        <th>
+            @Html.DisplayNameFor(model => model.ProName)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.ProImage)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.ProPrice)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Sold)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.PartID)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Category.CatName)
+        </th>
+        <th></th>
+    </tr>
+
+@foreach (var item in Model) {
+    <tr>
+        <td>
+            @Html.DisplayFor(modelItem => item.ProName)
+        </td>
+        <td>
+            @*@Html.DisplayFor(modelItem => item.ProImage)*@
+            <img src="~/Content/img/@item.ProImage" class="img-responsive" style="width:50px" alt="Image">
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.ProPrice)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Sold)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.PartID)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Category.CatName)
+        </td>
+        <td>
+            @Html.ActionLink("Edit", "Edit", new { id=item.ProId }) |
+            @Html.ActionLink("Details", "Details", new { id=item.ProId }) |
+            @Html.ActionLink("Delete", "Delete", new { id=item.ProId })
+        </td>
+    </tr>
+}
+
+</table>

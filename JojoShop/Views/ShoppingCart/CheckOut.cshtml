@@ -1,0 +1,103 @@
+﻿@using JojoShop.Models
+@{
+    ViewBag.Title = "CheckOut";
+}
+
+<h2>CheckOut</h2>
+@{
+    if (Session["Cart"] != null)
+    {
+        <table class="table">
+            <tr>
+                <td>Name</td>
+                <td>Quantity</td>
+                <td>Price</td>
+                <td>Sub Total</td>
+            </tr>
+            @foreach (var cart in (List<Cart>)Session["Cart"])
+            {
+                double p = Convert.ToDouble(cart.Product.ProPrice);
+                int q = Convert.ToInt32(cart.Quantity);
+                double sub = q * p;
+                <tr>
+                    <td>@cart.Product.ProName</td>
+                    <td>@cart.Quantity</td>
+                    <td>@Html.FormatValue(cart.Product.ProPrice, "{0:C}")</td>
+                    <td>@Html.FormatValue(sub, "{0:C}")</td>
+                </tr>
+            }
+            <tr>
+                @{
+                    List<Cart> temp = (List<Cart>)Session["Cart"];
+                    var total = temp.Sum(x => x.Quantity * x.Product.ProPrice);
+                }
+                <td colspan="2">
+                    &nbsp;
+                </td>
+                <td align="right">Total</td>
+                <td>
+                    @Html.FormatValue(total, "{0:C}")
+                </td>
+            </tr>
+        </table>
+    }
+    else
+    {
+        <h4>No item in your cart!</h4>
+    }
+
+}
+<h3>Customer's information</h3>
+@using (Html.BeginForm("ProcessOrder", "ShoppingCart", FormMethod.Post, new { id = "customer-form" }))
+{
+    <div class="form-horizontal">
+        <hr />
+        <div class="form-group">
+            <label class="control-label col-md-2">Customer's Name</label>
+            <div class="col-md-10">
+                <input type="text" name="cusName" class="form-control" />
+            </div>
+        </div>
+        <div class="form-group">
+            <label class="control-label col-md-2">Customer's Phone</label>
+            <div class="col-md-10">
+                <input type="text" name="cusPhone" class="form-control" />
+            </div>
+        </div>
+        <div class="form-group">
+            <label class="control-label col-md-2">Customer's Email</label>
+            <div class="col-md-10">
+                <input type="text" name="cusEmail" class="form-control" />
+            </div>
+        </div>
+        <div class="form-group">
+            <label class="control-label col-md-2">Customer's Address</label>
+            <div class="col-md-10">
+                <input type="text" name="cusAddress" class="form-control" />
+            </div>
+        </div>
+        <div class="form-group">
+            <div class="col-md-10">
+                <input type="submit" name="ProcessOrder" class="btn btn-default" />
+            </div>
+        </div>
+    </div>
+}
+<script>
+    $("#customer-form").validate({
+        rules: {
+            cusName: {
+                required: true
+            }
+            cusPhone: {
+                required: true
+            }
+            cusEmails: {
+                required: true
+            }
+            cusAddress: {
+                required: true
+            }
+        }
+    });
+</script>

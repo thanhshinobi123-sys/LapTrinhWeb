@@ -1,0 +1,59 @@
+﻿@*@model IEnumerable<JojoShop.Models.Product_Category>*@
+@using JojoShop.Models;
+@using PagedList;
+@using PagedList.Mvc;
+@model PagedList.IPagedList<Product_Category>
+@{
+    ViewBag.Title = "Home";
+    Layout = "~/Views/Layout/_LayoutPage1.cshtml";
+}
+<div class="container" style="padding-top:0px">
+    <h2 style="padding-top: 50px;" align="center">SẢN PHẨM GỢI Ý</h2>
+    <div class="row">
+
+        @foreach (var item in Model)
+        {<div class="col-xs-3">
+                <a href="@Url.Action("Details" ,"Home",new {id = item.ProId})">
+                    <div class="panel panel-info">
+                        <div class="pannel-heading">
+                            <img src="~/Content/img/@item.ProImage" class="img-responsive" style="width: 100%;" alt="">
+                        </div>
+                        <div class="panel-body">
+                            <div class="text"><h3>@Html.ActionLink(@item.ProName, "Details", new { id = item.ProId })</h3></div>
+                            <div class="price">@Html.FormatValue(item.ProPrice, "{0:c}")</div>
+                            <div class="daban">Đã bán: @item.Sold</div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        }
+    </div>
+</div>
+<style>
+    .pagination > .active > a, .pagination > .active > a:focus, .pagination > .active > a:hover, .pagination > .active > span, .pagination > .active > span:focus, .pagination > .active > span:hover {
+        z-index: 3;
+        color: #fff;
+        cursor: default;
+        background-color: #B237C4;
+        border-color: #B237C4;
+    }
+
+    .pagination > li > a, .pagination > li > span {
+        position: relative;
+        float: left;
+        padding: 6px 12px;
+        margin-left: -1px;
+        line-height: 1.42857143;
+        color: red;
+        text-decoration: none;
+        background-color: #fff;
+        border: 1px solid #ddd;
+    }
+</style>
+<center>
+    <div class="pagination">
+        Page @(Model.PageCount < Model.PageNumber ? 0 : Model.PageNumber)/@Model.PageCount
+        @Html.PagedListPager(Model, page => Url.Action("Index", new { page = page }))
+    </div>
+</center>
+

@@ -1,0 +1,72 @@
+﻿
+@{
+    ViewBag.Title = "About";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="~/Content/css/gioithieu.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <style>
+        /* CSS cho các phần nội dung */
+        .content {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.5s, transform 0.5s;
+        }
+
+            /* Hiệu ứng khi trở thành nổi bật */
+            .content.active {
+                opacity: 1;
+                transform: translateY(0);
+            }
+    </style>
+</head>
+<body>
+    <div class="row">
+        <div id="hinh" class="col-lg-4 content">
+            <a href="">
+                <img src="~/Content/img/jojo-logo.png" alt="">
+            </a>
+        </div>
+        <div id="gioithieu" class="col-lg-8 content">
+            <h2>JoJoShop là gì?</h2>
+            <p>JoJoshop là shop bán hàng dành cho các tín đồ đam mê loạt truyện tranh nổi tiếng <a href="https://vi.wikipedia.org/wiki/JoJo_no_Kimyō_na_Bōken">JoJo-Bizzare-Adventure</a> của tác giả <a href="https://en.wikipedia.org/wiki/Hirohiko_Araki">Hirohiko Araki.</a> Nơi đây chúng tôi cung cấp cho các "Jobros" những sản phẩm liên quan đến loạt truyện tranh đã nói trên.</p>
+        </div>
+    </div>
+    <div class="container">
+        <div class="row">
+            <h1 id="lienhe">LIÊN HỆ CHÚNG TÔI:</h1>
+            <div class="col-lg-3"></div>
+            <a target="_blank" href="https://www.facebook.com/profile.php?id=61550650049646"><div id="facebook" class="col-lg-1"><i class="fa fa-facebook"></i></div></a>
+            <a href="https://youtu.be/AQx_KMoCgJU"><div class="col-lg-2"><img src="~/Content/img/vinicius-leonidas-jojodance-completox8.gif" width="365px" height="365px" alt=""></a>
+        </div>
+        <div class="col-lg-2"></div>
+        <a target="_blank" href="https://instagram.com/jojoshop102?utm_source=qr&igshid=MzNlNGNkZWQ4Mg=="><div id="instagram" class="col-lg-1"><i class="fa fa-instagram"></i></div></a>
+        <div class="col-lg-3"></div>
+    </div>
+    </div>
+    <script>
+        const contentElements = document.querySelectorAll('.content');
+        function checkScroll() {
+          contentElements.forEach(content => {
+            const boundingRect = content.getBoundingClientRect();
+
+            if (boundingRect.top < window.innerHeight * 0.75) {
+              content.classList.add('active');
+            } else {
+              content.classList.remove('active');
+            }
+          });
+        }
+        window.addEventListener('scroll', checkScroll);
+        checkScroll();
+    </script>
+</body>
+</html>
+
